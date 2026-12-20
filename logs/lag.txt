@@ -1,0 +1,19 @@
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          3               150             147             rdkafka-78e4e8a0-2ea4-4c9f-abcd-c93e66efe20f /192.168.65.1   rdkafka
+сервис модели остановлен: kill -9
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          76              150             74              rdkafka-78e4e8a0-2ea4-4c9f-abcd-c93e66efe20f /192.168.65.1   rdkafka
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          76              150             74              -               -               -
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               rdkafka-6451cb65-c2aa-48bb-9d66-6a98d01b3ce8 /192.168.65.1   rdkafka
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               rdkafka-6451cb65-c2aa-48bb-9d66-6a98d01b3ce8 /192.168.65.1   rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               rdkafka-9095e5f9-1976-4ec3-a2b8-baafe7fa2be3 /192.168.65.1   rdkafka

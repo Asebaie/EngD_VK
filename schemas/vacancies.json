@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "vacancy",
+  "description": "Одна вакансия из выборки silver, сообщение топика vacancies",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии"},
+    "name": {"type": "string", "description": "название"},
+    "description": {"type": "string", "description": "текст описания"},
+    "sent_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$", "description": "время отправки в топик, ISO 8601"}
+  },
+  "required": ["vacancy_id", "name", "description", "sent_at"],
+  "additionalProperties": false
+}

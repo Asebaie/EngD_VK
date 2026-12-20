@@ -1,0 +1,14 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/20 01:34:07 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+gold.skill_stacks: медиана при зарплате не менее чем в 30 вакансиях, снапшот 3006044512255277968
++----+------+---------------+-----------+
+|size|stacks|vacancies_total|with_median|
++----+------+---------------+-----------+
+|   1|  1774|          30698|         66|
+|   2| 26295|         122143|        298|
+|   3|176154|         405784|        425|
++----+------+---------------+-----------+
+

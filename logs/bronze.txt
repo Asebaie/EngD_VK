@@ -1,0 +1,5 @@
+it_vacancies_2024.csv -> bronze.vacancies: строк 229388, колонок 23
+типы колонок: ['string']
+снапшот 2727568077075630426, файлов данных 2:
+  s3://hh-lake/lakehouse/bronze/vacancies/data/00000-0-cd5189a4-af92-446a-aa87-57a163a83283.parquet  122 МБ
+  s3://hh-lake/lakehouse/bronze/vacancies/data/00000-1-cd5189a4-af92-446a-aa87-57a163a83283.parquet  76 МБ

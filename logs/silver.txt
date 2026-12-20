@@ -1,0 +1,26 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/20 01:28:17 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+bronze: 229388 вакансий, вариант Frontend: 6051
+проверка | нарушений | действие
+обязательные поля | 0 | строка удалена
+дата не из будущего | 0 | строка удалена
+повтор vacancy_id | 0 | оставлена одна копия
+зарплата 10 000 - 2 000 000 | 4 | зарплата обнулена
+вилка от <= до | 0 | зарплата обнулена
+навыки разобраны верно | 0 | остановка
+silver.frontend_vacancies: строк 6051, с зарплатой в рублях на руки 2380
+схема: vacancy_id long, published_at date, snapshot_date date, name string, description string, area string, employer_name string, experience string, schedule string, employment string, currency string, url string, salary_from double, salary_to double, gross boolean, skills list<string>, salary double
+партиции по месяцу публикации:
+  2023-12: строк 303, файлов 1
+  2024-01: строк 327, файлов 1
+  2024-02: строк 659, файлов 1
+  2024-03: строк 990, файлов 1
+  2024-04: строк 287, файлов 1
+  2024-05: строк 431, файлов 1
+  2024-06: строк 327, файлов 1
+  2024-07: строк 634, файлов 1
+  2024-08: строк 1241, файлов 1
+  2024-09: строк 852, файлов 1

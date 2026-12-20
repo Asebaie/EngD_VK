@@ -1,0 +1,5 @@
+table_namespace  table_name          metadata_location                                                                                                 
+---------------  ------------------  ------------------------------------------------------------------------------------------------------------------
+bronze           vacancies           s3://hh-lake/lakehouse/bronze/vacancies/metadata/00000-98acdb77-35c2-49e6-821a-9ea1104f6f23.metadata.json         
+silver           frontend_vacancies  s3://hh-lake/lakehouse/silver/frontend_vacancies/metadata/00000-d84132d0-3531-4ad6-ac15-bf93c07ae088.metadata.json
+gold             skill_stacks        s3://hh-lake/lakehouse/gold/skill_stacks/metadata/00002-7d3b37c7-04ab-4f93-983b-b391b55ac224.metadata.json        

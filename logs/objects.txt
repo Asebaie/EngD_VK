@@ -1,0 +1,33 @@
+[2026-12-20 01:27:56 MSK] 122MiB STANDARD bronze/vacancies/data/00000-0-cd5189a4-af92-446a-aa87-57a163a83283.parquet
+[2026-12-20 01:27:55 MSK]  76MiB STANDARD bronze/vacancies/data/00000-1-cd5189a4-af92-446a-aa87-57a163a83283.parquet
+[2026-12-20 01:27:56 MSK] 2.6KiB STANDARD bronze/vacancies/metadata/00000-98acdb77-35c2-49e6-821a-9ea1104f6f23.metadata.json
+[2026-12-20 01:27:56 MSK] 6.7KiB STANDARD bronze/vacancies/metadata/cd5189a4-af92-446a-aa87-57a163a83283-m0.avro
+[2026-12-20 01:27:56 MSK] 1.7KiB STANDARD bronze/vacancies/metadata/snap-2727568077075630426-0-cd5189a4-af92-446a-aa87-57a163a83283.avro
+[2026-12-20 01:34:13 MSK] 765KiB STANDARD gold/skill_stacks/data/00000-0-2cdbd90b-ea5d-42bd-81a8-a026cbaae6e5.parquet
+[2026-12-20 01:36:55 MSK] 769KiB STANDARD gold/skill_stacks/data/00000-0-f6ef6e2d-cff6-4a3f-8bec-3d6fe574fe7c.parquet
+[2026-12-20 01:34:13 MSK] 1.6KiB STANDARD gold/skill_stacks/metadata/00000-34df9abf-7fb0-4a89-9fc9-57eb6ffd0f66.metadata.json
+[2026-12-20 01:34:51 MSK] 1.8KiB STANDARD gold/skill_stacks/metadata/00001-e9057278-ea05-49d9-98c3-695f3c4a523f.metadata.json
+[2026-12-20 01:36:56 MSK] 3.2KiB STANDARD gold/skill_stacks/metadata/00002-7d3b37c7-04ab-4f93-983b-b391b55ac224.metadata.json
+[2026-12-20 01:34:13 MSK] 4.5KiB STANDARD gold/skill_stacks/metadata/2cdbd90b-ea5d-42bd-81a8-a026cbaae6e5-m0.avro
+[2026-12-20 01:36:55 MSK] 4.5KiB STANDARD gold/skill_stacks/metadata/e4894c5f-b274-4f8c-95b7-2369e94ae1e1-m0.avro
+[2026-12-20 01:36:56 MSK] 4.5KiB STANDARD gold/skill_stacks/metadata/f6ef6e2d-cff6-4a3f-8bec-3d6fe574fe7c-m0.avro
+[2026-12-20 01:34:13 MSK] 1.7KiB STANDARD gold/skill_stacks/metadata/snap-3006044512255277968-0-2cdbd90b-ea5d-42bd-81a8-a026cbaae6e5.avro
+[2026-12-20 01:36:55 MSK] 1.8KiB STANDARD gold/skill_stacks/metadata/snap-6060308859936350470-0-e4894c5f-b274-4f8c-95b7-2369e94ae1e1.avro
+[2026-12-20 01:36:56 MSK] 1.8KiB STANDARD gold/skill_stacks/metadata/snap-8774354711615899914-0-f6ef6e2d-cff6-4a3f-8bec-3d6fe574fe7c.avro
+[2026-12-20 01:28:32 MSK] 291KiB STANDARD silver/frontend_vacancies/data/published_month=2023-12/00000-2-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 271KiB STANDARD silver/frontend_vacancies/data/published_month=2024-01/00000-0-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 586KiB STANDARD silver/frontend_vacancies/data/published_month=2024-02/00000-1-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 850KiB STANDARD silver/frontend_vacancies/data/published_month=2024-03/00000-4-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 269KiB STANDARD silver/frontend_vacancies/data/published_month=2024-04/00000-8-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 416KiB STANDARD silver/frontend_vacancies/data/published_month=2024-05/00000-3-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 278KiB STANDARD silver/frontend_vacancies/data/published_month=2024-06/00000-9-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 537KiB STANDARD silver/frontend_vacancies/data/published_month=2024-07/00000-6-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 1.0MiB STANDARD silver/frontend_vacancies/data/published_month=2024-08/00000-5-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 765KiB STANDARD silver/frontend_vacancies/data/published_month=2024-09/00000-7-e3948504-482d-4f22-87c3-17fcaf8a8bb1.parquet
+[2026-12-20 01:28:32 MSK] 2.4KiB STANDARD silver/frontend_vacancies/metadata/00000-d84132d0-3531-4ad6-ac15-bf93c07ae088.metadata.json
+[2026-12-20 01:28:32 MSK]  11KiB STANDARD silver/frontend_vacancies/metadata/e3948504-482d-4f22-87c3-17fcaf8a8bb1-m0.avro
+[2026-12-20 01:28:32 MSK] 1.8KiB STANDARD silver/frontend_vacancies/metadata/snap-9202340524270053456-0-e3948504-482d-4f22-87c3-17fcaf8a8bb1.avro
+198MiB	5 objects	hh-lake/lakehouse/bronze
+1.5MiB	11 objects	hh-lake/lakehouse/gold
+5.2MiB	13 objects	hh-lake/lakehouse/silver
+205MiB	29 objects	hh-lake/lakehouse

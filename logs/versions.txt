@@ -1,0 +1,36 @@
+история снапшотов gold.skill_stacks:
+время UTC | снапшот | родитель | операция | порог | строк | ссылка
+2026-12-19 22:34:13 | 3006044512255277968 | None | append | 30 | 204223 | hw3
+2026-12-19 22:36:55 | 6060308859936350470 | 3006044512255277968 | delete | 10 | 0 | 
+2026-12-19 22:36:56 | 8774354711615899914 | 6060308859936350470 | append | 10 | 204223 | main
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/20 01:37:13 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+версия hw3 против текущей:
++----+------+-----------------+----------+----------+-----------+----------+
+|size|stacks|vacancies_changed|median_hw3|median_now|same_median|new_median|
++----+------+-----------------+----------+----------+-----------+----------+
+|   1|  1774|                0|        66|       133|         66|        67|
+|   2| 26295|                0|       298|       937|        298|       639|
+|   3|176154|                0|       425|      2247|        425|      1822|
++----+------+-----------------+----------+----------+-----------+----------+
+
+стеки, у которых медиана появилась только в новой версии, топ-10 по числу вакансий:
++--------------------------------+---------+--------+----------+
+|stack                           |vacancies|salaries|median_now|
++--------------------------------+---------+--------+----------+
+|Docker + JavaScript + TypeScript|105      |28      |160800.0  |
+|Angular + HTML + JavaScript     |100      |27      |150000.0  |
+|Docker + JavaScript + React     |93       |25      |134850.0  |
+|Angular + React                 |89       |26      |130500.0  |
+|Atlassian Jira                  |88       |25      |190000.0  |
+|Docker + React + TypeScript     |88       |24      |149600.0  |
+|MobX + React                    |86       |28      |153300.0  |
+|AngularJS + HTML                |85       |25      |100000.0  |
+|MobX + TypeScript               |84       |27      |156600.0  |
+|HTTP                            |80       |26      |162000.0  |
++--------------------------------+---------+--------+----------+
+only showing top 10 rows

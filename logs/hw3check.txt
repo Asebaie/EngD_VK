@@ -1,0 +1,49 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/20 01:34:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+топ-10, навыков в стеке: 1
+место ДЗ 6 / ДЗ 3 | стек | вакансий ДЗ 6 / ДЗ 3 | медиана ДЗ 6 / ДЗ 3 | медиана ДЗ 6 по правилам ДЗ 3
+1 / 1 | JavaScript | 3193 / 3193 | 130000 / 130000 | 130000
+2 / 2 | TypeScript | 2202 / 2202 | 150000 / 155000 | 155000
+3 / 3 | React | 1924 / 1924 | 142500 / 150000 | 150000
+4 / 4 | Git | 1686 / 1686 | 121800 / 125000 | 125000
+5 / 5 | HTML | 1324 / 1324 | 105000 / 107500 | 107500
+6 / 6 | CSS | 1112 / 1112 | 104400 / 105000 | 105000
+7 / 7 | HTML5 | 945 / 945 | 115000 / 120000 | 120000
+8 / 8 | CSS3 | 926 / 926 | 115000 / 120000 | 120000
+9 / 9 | Redux | 693 / 693 | 150000 / 150000 | 150000
+10 / 10 | Vue.js | 688 / 688 | 121250 / 125000 | 125000
+
+топ-10, навыков в стеке: 2
+место ДЗ 6 / ДЗ 3 | стек | вакансий ДЗ 6 / ДЗ 3 | медиана ДЗ 6 / ДЗ 3 | медиана ДЗ 6 по правилам ДЗ 3
+1 / 1 | JavaScript + TypeScript | 1582 / 1582 | 150000 / 150000 | 150000
+2 / 2 | JavaScript + React | 1387 / 1387 | 140000 / 145000 | 145000
+3 / 3 | Git + JavaScript | 1298 / 1298 | 120000 / 120000 | 120000
+4 / 4 | React + TypeScript | 1228 / 1228 | 150000 / 150000 | 150000
+5 / 5 | HTML + JavaScript | 1057 / 1057 | 106250 / 107500 | 107500
+6 / 6 | CSS + JavaScript | 907 / 907 | 102225 / 105000 | 105000
+7 / 7 | CSS + HTML | 839 / 839 | 100000 / 100000 | 100000
+8 / 8 | HTML5 + JavaScript | 776 / 776 | 110000 / 115000 | 115000
+9 / 9 | CSS3 + JavaScript | 751 / 751 | 110000 / 115000 | 115000
+10 / 10 | Git + TypeScript | 746 / 746 | 145000 / 150000 | 150000
+
+топ-10, навыков в стеке: 3
+место ДЗ 6 / ДЗ 3 | стек | вакансий ДЗ 6 / ДЗ 3 | медиана ДЗ 6 / ДЗ 3 | медиана ДЗ 6 по правилам ДЗ 3
+1 / 1 | JavaScript + React + TypeScript | 895 / 895 | 150000 / 150000 | 150000
+2 / 2 | CSS + HTML + JavaScript | 686 / 686 | 100000 / 100000 | 100000
+3 / 3 | Git + JavaScript + TypeScript | 579 / 579 | 140000 / 145000 | 145000
+4 / 4 | CSS3 + HTML5 + JavaScript | 567 / 567 | 110000 / 110000 | 110000
+5 / 5 | Git + JavaScript + React | 548 / 548 | 130500 / 135000 | 135000
+6 / 6 | Git + HTML + JavaScript | 511 / 511 | 105000 / 105000 | 105000
+7 / 7 | JavaScript + React + Redux | 474 / 474 | 145000 / 150000 | 150000
+8 / 8 | Git + HTML5 + JavaScript | 450 / 450 | 111550 / 115000 | 115000
+9 / 9 | React + Redux + TypeScript | 447 / 447 | 150000 / 152500 | 152500
+10 / 10 | HTML + JavaScript + TypeScript | 432 / 432 | 135000 / 135000 | 135000
+
+место и число вакансий совпали с ДЗ 3: 30 из 30
+медиана совпала с ДЗ 3: 11 из 30
+медиана по правилам ДЗ 3 совпала с ДЗ 3: 30 из 30
+метка hw3 -> снапшот 3006044512255277968
